@@ -1,0 +1,29 @@
+<div class="login-container">
+  <mat-card>
+    <h2>Iniciar sesión</h2>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Email</mat-label>
+      <input matInput [(ngModel)]="email" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Contraseña</mat-label>
+      <input matInput [(ngModel)]="password" type="password" />
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" (click)="login()">
+      Entrar
+    </button>
+
+    @if(error){
+        <p class="error">{{ error }}</p>
+    }
+    
+    <div class="demo">
+      <p>👤 <b>Admin:</b> admin@test.com / 1234</p>
+      <p>👥 <b>Usuario:</b> user@test.com / 1234</p>
+    </div>
+  </mat-card>
+</div>
+
